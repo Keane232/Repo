@@ -1,0 +1,25 @@
+img {
+    width: 500px;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(11, 13, 11, 0.655);
+    color: rgba(51, 0, 255, 0.851);
+}
+
+ ul {
+    font-size: 40px;
+    color: beige;
+ }
+
+ * {
+    margin: 0;
+    padding: 0;
+ }
+
+ nav {
+    justify-content: space-around;
+    display: flex;
+ }
